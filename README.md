@@ -30,7 +30,7 @@ Vanilla Minecraft has several mechanics that players either AFK or treat as mind
 | **[FishingButBetter](https://github.com/sSnify/FishingButBetter)** | ✅ Released (`v2.1.0`) | Fishing & Sea Combat | 20 customizable levels, craftable custom rods, off-hand baits, tiered sea creatures & bosses with live BossBars, GUI compendium, PlaceholderAPI |
 | **MiningButBetter** | 🚧 Planned | Mining & Cave Encounters | Custom ore veins, mining fortune/heat mechanics, craftable drills/pickaxes, deep-slate mini-bosses |
 | **FarmingButBetter** | 🚧 Planned | Crops & Harvest Progression | Soil fertility, golden/mutated harvests, craftable watering cans & hoes, pest encounters |
-| **ForagingButBetter** | 🚧 Planned | Woodcutting & Forest Lore | Timber mastery levels, tree-feller custom axes, rare sap/amber drops, ancient forest guardian encounters |
+| **ForagingButBetter** | 🚧 Soon to be launched | Woodcutting & Forest Lore | Timber mastery levels, tree-feller custom axes, rare sap/amber drops, ancient forest guardian encounters |
 
 ---
 
